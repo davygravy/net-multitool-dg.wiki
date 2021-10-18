@@ -1,11 +1,5 @@
 Install Entware
 
-Tweak /etc/profile  # PATH, aliases
-
-```
-
-
-
 
 Tweak /opt/init.d/S06tailscaled
 
