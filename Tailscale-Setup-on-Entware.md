@@ -1,5 +1,7 @@
 Install Entware
 
+Need rc.unslung or some such...
+
 
 Tweak /opt/init.d/S06tailscaled
 
