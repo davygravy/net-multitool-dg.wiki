@@ -77,7 +77,8 @@ PROCS=tailscaled
 ARGS="--state=/opt/var/tailscaled.state"
 PREARGS=""
 DESC=$PROCS
-PATH=/opt/sbin:/opt/bin:/opt/usr/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/>
+PATH=/opt/sbin:/opt/bin:/opt/usr/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:
+##### Check this line above ... looks suspicious to me...
 
 modprobe tun
 sleep 2
@@ -90,7 +91,7 @@ echo 1 > /proc/sys/net/ipv4/ip_forward
 echo 1 > /proc/sys/net/ipv6/conf/all/forwarding 
 
 #  adjust to your own subnet!
-tailscale up --advertise-routes 192.168.11.0/24
+tailscale up --advertise-routes 192.168.11.0/24 --accept-routes
    
 ```
 
